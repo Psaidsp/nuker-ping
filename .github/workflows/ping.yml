@@ -1,0 +1,11 @@
+name: keepalive
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping NUKER (keeps free Render instance awake)
+        run: curl -fsS -m 90 https://nuker-b0ca.onrender.com/ -o /dev/null || true
