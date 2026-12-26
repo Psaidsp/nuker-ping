@@ -8,4 +8,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Ping NUKER (keeps free Render instance awake)
-        run: curl -fsS -m 90 https://nuker-b0ca.onrender.com/ -o /dev/null || true
+        run: curl -fsS -m 90 https://nuker-production-90e7763e.up.railway.app/api/ping -o /dev/null || true
